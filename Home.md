@@ -1,7 +1,10 @@
-# Home
-## About Optimizer API
+# About Optimizer API
 
-Optimizer API provide a service to adress Rich Vehicle Routing Problems. Using the denomination used by [Caceres-Cruz & al](https://dl.acm.org/citation.cfm?doid=2658850.2666003) the supported constraints are the following :
+Optimizer API provide a service to adress Rich Vehicle Routing Problems.
+At this purpose it can call [multiple tools](#interfaced-tools) or method to provide a solution with the provided constraints. Moreover, some pretreatments, also called [interpreters](#interpreters) can be applied in order to complete the problem or split it.
+
+## Capabilities
+Using the denomination used by [Caceres-Cruz & al](https://dl.acm.org/citation.cfm?doid=2658850.2666003) the supported constraints are the following :
 
 | Restriction | Code/Id |
 | ----------- | ------- |
@@ -33,8 +36,6 @@ Optimizer API provide a service to adress Rich Vehicle Routing Problems. Using t
 | Precendence Constraints | PC |
 
 & more...
-
-At this purpose it can call [multiple tools](#interfaced-tools) or method to provide a solution with the provided constraints. Moreover, some pretreatments, also called [interpreters](#interpreters) can be applied in order to complete the problem or split it.
 
 ## Interfaced tools
 ### [OR-Tools](https://github.com/google/or-tools)
