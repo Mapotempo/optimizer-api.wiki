@@ -41,8 +41,12 @@ Using the denomination used by [Caceres-Cruz & al](https://dl.acm.org/citation.c
 ### [OR-Tools](https://github.com/google/or-tools)
 Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems.
 
+A wrapper has been developped to allow the call of the expected model and constraints : [Optimizer-Ortools](https://github.com/Mapotempo/optimizer-ortools)
+
 ### [VROOM](https://github.com/VROOM-Project/vroom)
 VROOM is an open-source optimization engine written in C++14 that aim at providing good solutions to various real-life vehicle routing problems within a small computing time.
+
+VROOM provide a direct exchange format in JSON
 
 ## Interpreters
 ### Multi Modal
