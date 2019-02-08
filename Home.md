@@ -1,0 +1,54 @@
+# Home
+## About Optimizer API
+
+Optimizer API provide a service to adress Rich Vehicle Routing Problems. Using the denomination used by [Caceres-Cruz & al](https://dl.acm.org/citation.cfm?doid=2658850.2666003) the supported constraints are the following :
+
+| Restriction | Code/Id |
+| ----------- | ------- |
+| Multiproducts | CP |
+| Vehicle Capacity | C       |
+| Homogeneous Fleet of Vehicles | FO |
+| Heterogeneous Fleet of Vehicles | FE |
+| Fixed Fleet of Vehicles | VF |
+| Fixed Cost pet Vehicles | FC |
+| Variable Cost of Vehicles | VC |
+| Vehicle Site Dependance | DS |
+| Vehicle Road Dependence *(router side)* | DR |
+| Duration Constraints/Length | L |
+| Driver Shifts/Workind Regulations *(partially)* | D |
+| Balanced Routes *(partially)* | BR |
+| Symmetric Cost Matrix | CS |
+| Asymmetric Cost Matrix | CA |
+| Intraroute Replenishments | IR |
+| Time Windows | TW |
+| Multiple Time Windows | MW |
+| Pickup & Delivery | PD |
+| Simultaneous Pickup & Delivery | PS |
+| Multiple Visits | MV |
+| Multiperiod/Periodic | MP |
+| Multidepot | MD |
+| Different End Locations/Open Routes | O |
+| Different Start and End Locations | DA |
+| Departure from Different Locations | DD |
+| Precendence Constraints | PC |
+
+& more...
+
+At this purpose it can call [multiple tools](#interfaced-tools) or method to provide a solution with the provided constraints. Moreover, some pretreatments, also called [interpreters](#interpreters) can be applied in order to complete the problem or split it.
+
+## Interfaced tools
+### [OR-Tools](https://github.com/google/or-tools)
+Google Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and portable software suite for solving combinatorial optimization problems.
+
+### [VROOM](https://github.com/VROOM-Project/vroom)
+VROOM is an open-source optimization engine written in C++14 that aim at providing good solutions to various real-life vehicle routing problems within a small computing time.
+
+## Interpreters
+### Multi Modal
+### Periodic
+### Several Solutions
+### Split Clustering
+
+## Heuristics
+## Examples
+
