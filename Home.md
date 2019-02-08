@@ -58,5 +58,5 @@ VROOM provide a direct exchange format in JSON
 ### OR-Tools heuristics
 ### Assemble
 ### Scheduling
-## Examples
+## [Examples](https://github.com/Mapotempo/optimizer-api/wiki/Examples)
 
