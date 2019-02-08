@@ -55,7 +55,7 @@ VROOM provide a direct exchange format in JSON
 ### Split Clustering
 
 ## Heuristics
-### OR-tools heuristics
+### OR-Tools heuristics
 ### Assemble
 ### Scheduling
 ## Examples
