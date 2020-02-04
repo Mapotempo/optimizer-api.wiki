@@ -56,3 +56,71 @@ Some additional parameters are available :
 * **overall_duration** Define the maximum work duration over whole period for the vehicle, if planning goes for several days
 * **distance** Define the maximum distance of the vehicle route
 * **maximum_ride_time** and **maximum_ride_distance** To define a maximum ride distance or duration, you can set the "maximum_ride_distance" and "maximum_ride_time" parameters with meter and seconds.
+
+
+Multiple vehicles
+```json
+  "vehicles": [{
+    "id": "vehicle_id-1",
+    "router_mode": "car",
+    "router_dimension": "time",
+    "speed_multiplier": 1.0,
+    "timewindow": {
+      "start": 0,
+      "end": 7200
+    },
+    "start_point_id": "vehicle-start",
+    "end_point_id": "vehicle-end",
+    "cost_fixed": 500.0,
+    "cost_distance_multiplier": 1.0,
+    "cost_time_multiplier": 1.0
+  },{
+    "id": "vehicle_id-2",
+    "router_mode": "truck",
+    "router_dimension": "distance",
+    "speed_multiplier": 0.9,
+    "timewindow": {
+      "start": 8900,
+      "end": 14400
+    },
+    "start_point_id": "vehicle-start",
+    "end_point_id": "vehicle-end",
+    "cost_fixed": 4000.0,
+    "cost_distance_multiplier": 0.60,
+    "cost_time_multiplier": 0
+  }]
+```
+Multiple depots
+Depots can be set to any points or stay free (in such case don\'t send the associated key word)
+```json
+  "vehicles": [{
+    "id": "vehicle_id-1",
+    "router_mode": "car",
+    "router_dimension": "time",
+    "speed_multiplier": 1.0,
+    "start_point_id": "vehicle-start-1",
+    "end_point_id": "vehicle-start-1",
+    "cost_fixed": 500.0,
+    "cost_distance_multiplier": 1.0,
+    "cost_time_multiplier": 1.0
+  }, {
+    "id": "vehicle_id-2",
+    "router_mode": "truck",
+    "router_dimension": "distance",
+    "speed_multiplier": 0.9,
+    "start_point_id": "vehicle-start-2",
+    "end_point_id": "vehicle-end-2",
+    "cost_fixed": 4000.0,
+    "cost_distance_multiplier": 0.60,
+    "cost_time_multiplier": 0
+  }, {
+    "id": "vehicle_id-2",
+    "router_mode": "car",
+    "router_dimension": "time",
+    "speed_multiplier": 1.0,
+    "end_point_id": "vehicle-end-2",
+    "cost_fixed": 500.0,
+    "cost_distance_multiplier": 1.0,
+    "cost_time_multiplier": 1.0
+  }]
+```
