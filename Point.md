@@ -18,7 +18,8 @@ With coordinates
       "location": {
         "lat": visit_lat,
         "lon": visit_lon
-      }, {
+      }
+    }, {
       "id": "visit-point-2",
       "location": {
         "lat": visit_lat,
