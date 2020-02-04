@@ -1,4 +1,3 @@
-### <a name="timewindows"></a>**TimeWindows**
 Define a time interval when a resource is available or when an activity can begin. By default times and durations are supposed to be defined in seconds. If a time matrix is send with the problem, values must be set on the same time unit.
 Vehicles only have single timewindow
 ```json
