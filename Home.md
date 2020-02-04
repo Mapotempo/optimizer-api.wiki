@@ -55,7 +55,7 @@ The data model is constructed around a main object called **vrp** and is constit
 ```
 Those high level entities are completed by few others as **[Timewindows](https://github.com/Mapotempo/optimizer-api/wiki/Timewindow)** and **[Activities](https://github.com/Mapotempo/optimizer-api/wiki/Activity)** which are locally defined.
 To define the model, the first step will be to describe every **[Point](https://github.com/Mapotempo/optimizer-api/wiki/Point)** which will be used in the description of the problem. This will include the depots and the customers locations.
-Furthermore at least one **[Vehicle](https://github.com/Mapotempo/optimizer-api/wiki/Vehicle)** is mandatory and define at least one **[Service](https://github.com/Mapotempo/optimizer-api/wiki/Service-and-Shipment)** or **[https://github.com/Mapotempo/optimizer-api/wiki/Service-and-Shipment](Shipment)** will be essential to launch the solve.
+Furthermore at least one **[Vehicle](https://github.com/Mapotempo/optimizer-api/wiki/Vehicle)** is mandatory and define at least one **[Service](https://github.com/Mapotempo/optimizer-api/wiki/Service-and-Shipment)** or **[Shipment](https://github.com/Mapotempo/optimizer-api/wiki/Service-and-Shipment)** will be essential to launch the solve.
 The others entities are optional but may be mandatory regarding the problem to be adressed.
 
 ## Interfaced tools
