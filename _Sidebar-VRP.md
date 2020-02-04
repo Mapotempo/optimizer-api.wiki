@@ -15,5 +15,7 @@
 
 [**Relation**](https://github.com/Mapotempo/optimizer-api/wiki/Relation)
 
-[Configuration](https://github.com/Mapotempo/optimizer-api/wiki/Configuration)
+[**Zone**](https://github.com/Mapotempo/optimizer-api/wiki/Zone)
+
+[**Configuration**](https://github.com/Mapotempo/optimizer-api/wiki/Configuration)
 
