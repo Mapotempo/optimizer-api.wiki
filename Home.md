@@ -42,15 +42,15 @@ The data model is constructed around a main object called **vrp** and is constit
 
 ```json
 "vrp": {
-  "points": [..],
-  "vehicles": [..],
-  "units": [..],
-  "services": [..],
-  "shipments": [..],
-  "matrices": [..],
-  "rests": [..],
-  "relations": [..],
-  "configuration": {..}
+  "points": [],
+  "vehicles": [],
+  "units": [],
+  "services": [],
+  "shipments": [],
+  "matrices": [],
+  "rests": [],
+  "relations": [],
+  "configuration": {}
 }
 ```
 Those high level entities are completed by few others as **[Timewindows](https://github.com/Mapotempo/optimizer-api/wiki/Timewindow)** and **[Activities](https://github.com/Mapotempo/optimizer-api/wiki/Activity)** which are locally defined.
