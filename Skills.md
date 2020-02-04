@@ -46,7 +46,7 @@ Some vehicles can change its __skills__ once empty, passing from one configurati
     "skills": [
         ["cool"],
         ["frozen"]
-      ]
+      ],
     "cost_fixed": 0.0,
     "cost_distance_multiplier": 0.0,
     "cost_time_multiplier": 1.0
