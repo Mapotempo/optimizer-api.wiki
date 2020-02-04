@@ -1,19 +1,19 @@
 **VRP**
-----
+***
 
-[Point](https://github.com/Mapotempo/optimizer-api/wiki/Point)
+[**Point**](https://github.com/Mapotempo/optimizer-api/wiki/Point)
 
-[Unit](https://github.com/Mapotempo/optimizer-api/wiki/Unit)
+[**Unit**](https://github.com/Mapotempo/optimizer-api/wiki/Unit)
 
-[Vehicle](https://github.com/Mapotempo/optimizer-api/wiki/Vehicle)
+[**Vehicle**](https://github.com/Mapotempo/optimizer-api/wiki/Vehicle)
 
-[Service and Shipment](https://github.com/Mapotempo/optimizer-api/wiki/Service-and-Shipment)
+[**Service and Shipment**](https://github.com/Mapotempo/optimizer-api/wiki/Service-and-Shipment)
 
-[Matrix](https://github.com/Mapotempo/optimizer-api/wiki/Matrix)
+[**Matrix**](https://github.com/Mapotempo/optimizer-api/wiki/Matrix)
 
-[Rest](https://github.com/Mapotempo/optimizer-api/wiki/Rest)
+[**Rest**](https://github.com/Mapotempo/optimizer-api/wiki/Rest)
 
-[Relation](https://github.com/Mapotempo/optimizer-api/wiki/Relation)
+[**Relation**](https://github.com/Mapotempo/optimizer-api/wiki/Relation)
 
-[Configuration](/Configuration)
+[Configuration](https://github.com/Mapotempo/optimizer-api/wiki/Configuration)
 
