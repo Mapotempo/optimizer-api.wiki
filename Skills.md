@@ -10,7 +10,7 @@ A vehicle can carry the __services__ or __shipments__ with the defined __skills_
     "end_point_id": "vehicle-end",
     "skills": [
         ["frozen"]
-      ]
+      ],
     "cost_fixed": 0.0,
     "cost_distance_multiplier": 0.0,
     "cost_time_multiplier": 1.0
