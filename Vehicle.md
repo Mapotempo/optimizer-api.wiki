@@ -58,7 +58,7 @@ Some additional parameters are available :
 * **maximum_ride_time** and **maximum_ride_distance** To define a maximum ride distance or duration, you can set the "maximum_ride_distance" and "maximum_ride_time" parameters with meter and seconds.
 
 
-Multiple vehicles
+### Multiple vehicles
 ```json
   "vehicles": [{
     "id": "vehicle_id-1",
@@ -90,7 +90,7 @@ Multiple vehicles
     "cost_time_multiplier": 0
   }]
 ```
-Multiple depots
+### Multiple depots
 Depots can be set to any points or stay free (in such case don\'t send the associated key word)
 ```json
   "vehicles": [{
