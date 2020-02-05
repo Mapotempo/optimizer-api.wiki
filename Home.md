@@ -75,3 +75,17 @@ VROOM provide a direct exchange format in JSON
 
 ## [Examples](https://github.com/Mapotempo/optimizer-api/wiki/Examples)
 
+## Generate client
+A client class could be generated using [swagger-codegen](https://github.com/swagger-api/swagger-codegen).
+At this purpose, the current master and dev branches generates incorrect documentation.
+
+The client can be generated using the following JSON:
+[spec_file.json](https://gist.github.com/braktar/c1eeacbf1919f9fa3fe243768888bf9c)
+
+To generate the associated Ruby gem:
+```ruby
+java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate -i spec_file.json -l ruby -o optimizer-client -DgemName=optimizer-client
+```
+
+This gives the following project
+[Optimizer-Client](https://github.com/braktar/optimizer-client)
