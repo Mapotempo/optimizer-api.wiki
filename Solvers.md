@@ -1,3 +1,12 @@
+The API has been built to wrap a large panel of  Traveling Salesman Problem(TSP) and Vehicle Routing Problem(VRP) constraints in order to call the most fitted solvers.
+
+The currently integreted solvers are:
+*   **[Vroom](https://github.com/VROOM-Project/vroom)** only handle the basic Traveling Salesman Problem.
+*   **[ORtools](https://github.com/google/or-tools)** handle multiple vehicles, timewindows, quantities, skills and lateness.
+*   **[Jsprit](https://github.com/graphhopper/jsprit)** handle multiple vehicles, timewindows, quantities, skills and setup duration. (Not used @Mapotempo)
+
+### Asserts
+
 In order to select which solver will be used, we have created several assert. If the conditions are satisfied, the solver called can be used.
 
 *   **assert_at_least_one_mission** :
