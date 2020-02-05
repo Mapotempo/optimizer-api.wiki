@@ -1,6 +1,6 @@
 ### Service
 Describe more specifically the activities to be performed.
-Services are single activities which are self-sufficient.
+Services are single [activities](https://github.com/Mapotempo/optimizer-api/wiki/Activity) which are self-sufficient.
 ```json
   "services": [{
     "id": "visit",
@@ -17,8 +17,8 @@ Services are single activities which are self-sufficient.
 ```
 
 ### Shipment
-Shipments are a couple of indivisible activities, the __pickup__ is the action which must take-off a package and the __delivery__ the action which deliver this particular package.
-__pickup__ and __delivery__ are build following the __activity__ model
+Shipments are a couple of indivisible [activities](https://github.com/Mapotempo/optimizer-api/wiki/Activity), the __pickup__ is the action which must take-off a package and the __delivery__ the action which deliver this particular package.
+__pickup__ and __delivery__ are build following the __[activity](https://github.com/Mapotempo/optimizer-api/wiki/Activity)__ model
 ```json
   "shipments": [{
     "id": "shipment",
