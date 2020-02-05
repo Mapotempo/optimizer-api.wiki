@@ -36,7 +36,7 @@ __pickup__ and __delivery__ are build following the __activity__ model
   }]
 ```
 
-###Pickup or Delivery
+### Pickup or Delivery
 Services can be set with a __pickup__ or a __delivery__ type which inform the solver about the activity to perform. The __pickup__ allows a reload action within the route, the __delivery__ allows to drop off resources.
 ```json
   "services": [{
