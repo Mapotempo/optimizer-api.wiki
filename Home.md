@@ -69,5 +69,8 @@ VROOM is an open-source optimization engine written in C++14 that aim at providi
 
 VROOM provide a direct exchange format in JSON
 
+##[Resolution](https://github.com/Mapotempo/optimizer-api/wiki/Resolution)
+
+
 ## [Examples](https://github.com/Mapotempo/optimizer-api/wiki/Examples)
 
