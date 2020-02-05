@@ -50,7 +50,7 @@ The data model is constructed around a main object called **vrp** and is constit
   "matrices": [],
   "rests": [],
   "relations": [],
-  "zones": []
+  "zones": [],
   "configuration": {}
 }
 ```
