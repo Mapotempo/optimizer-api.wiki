@@ -33,7 +33,8 @@ Missions must be carried by a vehicle which have at least all the required skill
   }
 ```
 
-### <a name="alternative-skills"></a>Alternative Skills³
+### <a name="alternative-skills"></a>Alternative Skills
+_This feature is currently only supported by Jsprit_
 Some vehicles can change its __skills__ once empty, passing from one configuration to another. Here passing from a configuration it can carry only cool products from another it can only tool frozen ones and vice versa.
 ```json
   "vehicles": [{
