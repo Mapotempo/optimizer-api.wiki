@@ -91,5 +91,5 @@ Inform of the package size, shift within a route once loaded into a vehicle.
       "value": 8
     }]
   }
-The "refill" parameters allow to let the optimizer decide how many values of the current quantity can be loaded at the current activity.
 ```
+The "refill" parameters allow to let the optimizer decide how many values of the current quantity can be loaded at the current activity.
