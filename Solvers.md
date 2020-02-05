@@ -10,9 +10,9 @@ The currently integreted solvers are:
 In order to select which solver will be used, we have created several assert. If the conditions are satisfied, the solver called can be used.
 
 *   **assert_at_least_one_mission** :
- *ORtools, Vroom*. The VRP has at least one service or one shipment.
+ *OR-Tools, Vroom*. The VRP has at least one service or one shipment.
 *   **assert_end_optimization** :
- *ORtools*. The VRP has a resolution_duration or a resolution_iterations_without_improvment.
+ *OR-Tools*. The VRP has a resolution_duration or a resolution_iterations_without_improvment.
 *   **assert_matrices_only_one** :
  *Vroom*. The VRP has only one matrix or only one vehicle configuration type (router_mode, router_dimension, speed_multiplier).
 *   **assert_no_relations** :
@@ -32,9 +32,9 @@ In order to select which solver will be used, we have created several assert. If
 *   **assert_one_vehicle_only_or_no_sticky_vehicle** :
  *Vroom*. The VRP has no more than one vehicle || The Services and Shipments have no sticky_vehicle.
 *   **assert_only_empty_or_fill_quantities** :
- *ORtools*. The VRP have no services which empty and fill the same quantity.
+ *OR-Tools*. The VRP have no services which empty and fill the same quantity.
 *   **assert_points_same_definition** :
- *ORtools, Vroom*. All the Points have the same definition, location || matrix_index || matrix_index.
+ *OR-Tools, Vroom*. All the Points have the same definition, location || matrix_index || matrix_index.
 *   **assert_services_at_most_two_timewindows** :
  The Services have at most two timewindows
 *   **assert_services_no_capacities** :
@@ -56,13 +56,13 @@ In order to select which solver will be used, we have created several assert. If
 *   **assert_units_only_one** :
  The VRP has at most one unit.
 *   **assert_vehicles_at_least_one** :
- *ORtools*. The VRP has at least one vehicle.
+ *OR-Tools*. The VRP has at least one vehicle.
 *   **assert_vehicles_capacities_only_one** :
  The Vehicles have at most one capacity.
 *   **assert_vehicles_no_alternative_skills** :
- *ORtools*. The Vehicles have no altenartive skills.
+ *OR-Tools*. The Vehicles have no altenartive skills.
 *   **assert_vehicles_no_capacity_initial** :
- *ORtools*. The Vehicles have no inital capcity different than 0.
+ *OR-Tools*. The Vehicles have no inital capcity different than 0.
 *   **assert_vehicles_no_duration_limit** :
  *Vroom*. The Vehicles have no duration.
 *   **assert_vehicles_no_end_time_or_late_multiplier** :
@@ -78,7 +78,7 @@ In order to select which solver will be used, we have created several assert. If
 *   **assert_vehicles_no_timewindow** :
  The Vehicles have no timewindow.
 *   **assert_vehicles_no_zero_duration** :
- *ORtools*. The Vehicles have no duration equal to 0.
+ *OR-Tools*. The Vehicles have no duration equal to 0.
 *   **assert_vehicles_only_one** :
  *Vroom*. The VRP has only one vehicle and the VRP has no schedule range indices and no schedule range date.
 *   **assert_vehicles_start** :
@@ -86,4 +86,4 @@ In order to select which solver will be used, we have created several assert. If
 *   **assert_vehicles_start_or_end** :
  *Vroom*. The Vehicles have no start_point and no end_point.
 *   **assert_zones_only_size_one_alternative** :
- *ORtools*. The Zones have at most one alternative allocation.
+ *OR-Tools*. The Zones have at most one alternative allocation.
