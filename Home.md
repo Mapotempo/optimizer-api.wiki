@@ -87,5 +87,5 @@ To generate the associated Ruby gem:
 java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate -i spec_file.json -l ruby -o optimizer-client -DgemName=optimizer-client
 ```
 
-This gives the following project
+This gives the following project:
 [Optimizer-Client](https://github.com/braktar/optimizer-client)
