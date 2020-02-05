@@ -2,7 +2,7 @@ The API has been built to wrap a large panel of  Traveling Salesman Problem(TSP)
 
 The currently integreted solvers are:
 *   **[Vroom](https://github.com/VROOM-Project/vroom)** only handle the basic Traveling Salesman Problem.
-*   **[ORtools](https://github.com/google/or-tools)** handle multiple vehicles, timewindows, quantities, skills and lateness.
+*   **[OR-Tools](https://github.com/google/or-tools)** handle multiple vehicles, timewindows, quantities, skills and lateness.
 *   **[Jsprit](https://github.com/graphhopper/jsprit)** handle multiple vehicles, timewindows, quantities, skills and setup duration. (Not used @Mapotempo)
 
 ### Asserts
