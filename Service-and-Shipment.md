@@ -1,3 +1,4 @@
+### Service
 Describe more specifically the activities to be performed.
 Services are single activities which are self-sufficient.
 ```json
@@ -14,6 +15,8 @@ Services are single activities which are self-sufficient.
     }
   }
 ```
+
+### Shipment
 Shipments are a couple of indivisible activities, the __pickup__ is the action which must take-off a package and the __delivery__ the action which deliver this particular package.
 __pickup__ and __delivery__ are build following the __activity__ model
 ```json
@@ -30,5 +33,41 @@ __pickup__ and __delivery__ are build following the __activity__ model
       "point_id": "visit-point-2",
       "duration": 2100.0
     }
+  }]
+```
+
+###Pickup or Delivery
+Services can be set with a __pickup__ or a __delivery__ type which inform the solver about the activity to perform. The __pickup__ allows a reload action within the route, the __delivery__ allows to drop off resources.
+```json
+  "services": [{
+    "id": "visit-pickup",
+    "type": "pickup",
+    "activity": {
+      "point_id": "visit-point-1",
+      "timewindows": [{
+        "start": 3600,
+        "end": 4800
+      }],
+      "duration": 2100.0
+    },
+    "quantities": [{
+      "unit_id": "unit-Kg",
+      "value": 8
+    }]
+  }, {
+    "id": "visit-delivery",
+    "type": "delivery",
+    "activity": {
+      "point_id": "visit-point-2",
+      "timewindows": [{
+        "start": 3600,
+        "end": 4800
+      }],
+      "duration": 2100.0
+    },
+    "quantities": [{
+      "unit_id": "unit-Kg",
+      "value": 6
+    }]
   }]
 ```
