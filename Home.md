@@ -76,7 +76,7 @@ VROOM provide a direct exchange format in JSON
 ## [Examples](https://github.com/Mapotempo/optimizer-api/wiki/Examples)
 
 ## Generate client
-A client class could be generated using [swagger-codegen](https://github.com/swagger-api/swagger-codegen).
+A client class could be generated using [swagger-codegen 2.4.12](https://github.com/swagger-api/swagger-codegen/tree/v2.4.12).
 At this purpose, the current master and dev branches generates incorrect documentation.
 
 The client can be generated using the following JSON:
@@ -89,3 +89,6 @@ java -jar modules/swagger-codegen-cli/target/swagger-codegen-cli.jar generate -i
 
 This gives the following project:
 [Optimizer-Client](https://github.com/braktar/optimizer-client)
+
+Languages also available with swagger-codegen: 
+> ActionScript, Ada, Apex, Bash, C# (.net 2.0, 3.5 or later), C++ (cpprest, Qt5, Tizen), Clojure, Dart, Elixir, Elm, Eiffel, Erlang, Go, Groovy, Haskell (http-client, Servant), Java (Jersey1.x, Jersey2.x, OkHttp, Retrofit1.x, Retrofit2.x, Feign, RestTemplate, RESTEasy, Vertx, Google API Client Library for Java, Rest-assured), Kotlin, Lua, Node.js (ES5, ES6, AngularJS with Google Closure Compiler annotations) Objective-C, Perl, PHP, PowerShell, Python, R, Ruby, Rust (rust, rust-server), Scala (akka, http4s, swagger-async-httpclient), Swift (2.x, 3.x, 4.x, 5.x), Typescript (Angular1.x, Angular2.x, Fetch, jQuery, Node)
