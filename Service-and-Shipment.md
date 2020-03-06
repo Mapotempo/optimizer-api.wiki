@@ -5,6 +5,7 @@ Services are single [activities](https://github.com/Mapotempo/optimizer-api/wiki
   "services": [{
     "id": "visit",
     "type": "service",
+    "position": "always_first",
     "activity": {
       "point_id": "visit-point-1",
       "timewindows": [{
@@ -15,6 +16,15 @@ Services are single [activities](https://github.com/Mapotempo/optimizer-api/wiki
     }
   }
 ```
+
+**position** field allows user to provide an indication on when service activity should take place among one route. Several values are available for this parameter : 
+* "neutral" (default value) : service can take place at any position of the route, 
+* "always_first" : service should take place at the beginning of the route that is to say in first position or among other services with this constraint, at the beginning of the route.
+* "always_last" : service should take place at the end of the route that is to say in last position or among other services with this constraint, at the end of the route.
+* "always_middle" : service should not be in first or last positions of the route.
+
+Complementary options are also available : "never_first", "never_last", "never_middle".
+
 
 ### Shipment
 Shipments are a couple of indivisible [activities](https://github.com/Mapotempo/optimizer-api/wiki/Activity), the __pickup__ is the action which must take-off a package and the __delivery__ the action which deliver this particular package.
