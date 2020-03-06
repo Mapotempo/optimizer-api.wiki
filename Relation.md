@@ -8,9 +8,6 @@ Those could be of the following types:
   * **minimum_day_lapse** : Define a minimum number of unworked days between two worked days. For instance, if you what one visit per week, you should use a minimum lapse of 7.
   If the first service is assigned on a Monday then, with this minimum lapse, the solver will try to keep all these service\'s visits on Mondays.
   * **maximum_day_lapse** : Define a maximum number of unworked days between two worked days.
-  * **force_end** : The linked activities are the only which can be set as last of a route. (Only one relation of this kind is considered)
-  * **force_first** : The linked activities are the only which can be set as first of a route. (Only one relation of this kind is considered)
-  * **never_first** : The linked activities can\'t be set as first of a vehicle.
   * **vehicle_group_duration** : The sum of linked vehicles duration should not exceed lapse over whole period.
 Some relations need to be extended over all period. Parameter **periodicity** allows to express recurrence of the relation over the period.
 
