@@ -5,9 +5,9 @@ Services are single [activities](https://github.com/Mapotempo/optimizer-api/wiki
   "services": [{
     "id": "visit",
     "type": "service",
-    "position": "always_first",
     "activity": {
       "point_id": "visit-point-1",
+      "position": "always_first",
       "timewindows": [{
         "start": 3600,
         "end": 4800
@@ -72,6 +72,7 @@ Services can be set with a __pickup__ or a __delivery__ type which inform the so
     "type": "delivery",
     "activity": {
       "point_id": "visit-point-2",
+      "position": "always_last",
       "timewindows": [{
         "start": 3600,
         "end": 4800
