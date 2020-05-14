@@ -1,4 +1,4 @@
-[**Building**](https://github.com/Mapotempo/optimizer-api/blob/master/README.md)
+[**Installation**](https://github.com/Mapotempo/optimizer-api/blob/master/README.md)
 ----
 **VRP**
 ----
