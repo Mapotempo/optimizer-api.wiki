@@ -1,5 +1,3 @@
-[**Installation**](https://github.com/Mapotempo/optimizer-api/blob/master/README.md)
-----
 **VRP**
 ----
 [**Point**](https://github.com/Mapotempo/optimizer-api/wiki/Point)
