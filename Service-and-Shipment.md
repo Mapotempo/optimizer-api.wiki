@@ -13,7 +13,8 @@ Services are single [activities](https://github.com/Mapotempo/optimizer-api/wiki
         "end": 4800
       }],
       "duration": 2100.0
-    }
+    },
+    "sticky_vehicle_ids": ["vehicle_id1", "vehicle_id2"]
   }
 ```
 
@@ -25,6 +26,7 @@ Services are single [activities](https://github.com/Mapotempo/optimizer-api/wiki
 
 Complementary options are also available : "never_first", "never_last", "never_middle".
 
+**sticky_vehicle_ids** field allows user to specify whenever only a subset of vehicles can be assigned to this service. There can be one or several vehicle ids in the list.
 
 ### Shipment
 Shipments are a couple of indivisible [activities](https://github.com/Mapotempo/optimizer-api/wiki/Activity), the __pickup__ is the action which must take-off a package and the __delivery__ the action which deliver this particular package.
@@ -42,7 +44,8 @@ __pickup__ and __delivery__ are build following the __[activity](https://github.
     "delivery": {
       "point_id": "visit-point-2",
       "duration": 2100.0
-    }
+    },
+    "sticky_vehicle_ids": ["vehicle_id1"],
   }]
 ```
 
