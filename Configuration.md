@@ -12,11 +12,11 @@ Preprocessing parameters will twist the problem in order to simplify or orient t
 You can ask to apply some clustering method before solving. **partitions** structure specifies which clustering steps should be performed.
 Each partition step should be defined by a method:
   * **balanced_kmeans**
-  * **hierarchical_tree**
+  * **hierarchical_tree**  
 Each partition step should be defined by a metric, which will be used to partition:
   * **duration**
   * **visits**
-  * any existing unit
+  * any existing unit  
 Each partition step should be defined by a entity:
   * **vehicle**
   * **work_day**
